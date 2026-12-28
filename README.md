@@ -4,7 +4,7 @@
 
 In a five-cell simulation, a controller that combined a 30-second dwell rule with an OFF latch made **51.67% fewer pair changes** than unconstrained beam search. Its mean delivered-energy gain fell by just **0.0124 percentage points** across 13 operating conditions, using the rounded means in the report.
 
-[Full report (PDF)](docs/report.pdf) · [195 simulation results](data/cases.csv) · [Analysis code](analysis/analyze.py) · [Related MATLAB study](matlab/)
+[Full report (PDF)](docs/report.pdf) · [Presentation (PPTX)](docs/presentation.pptx) · [195 simulation results](data/cases.csv) · [Analysis code](analysis/analyze.py) · [Related MATLAB study](matlab/)
 
 ![Each operating condition shows fewer pair changes with dwell and latching than with beam search.](figures/pairs.png)
 
