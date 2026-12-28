@@ -1,0 +1,6 @@
+__pycache__/
+.venv/
+*.asv
+matlab/results/generated/*.mat
+matlab/results/generated/paper_data/
+matlab/results/generated/paper_figures/
